@@ -1,0 +1,129 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Import Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap");
+
+:root {
+    --primary: #e6e7ee;
+    --secondary: #2D4CC8;
+    --success: #18634B;
+    --info: #0056B3;
+    --warning: #F0B400;
+    --danger: #A91E2C;
+    --light: #D1D9E6;
+    --dark: #31344b;
+    --white: #ECF0F3;
+    --gray: #44476A;
+    --neutral: #ECF0F3;
+    --soft: #e6e7ee;
+    --black: #262833;
+    --purple: #6f42c1;
+}
+
+body {
+    background-color: var(--primary);
+    color: var(--gray);
+    font-family: "Nunito Sans", sans-serif;
+}
+
+/* --- Neumorphism Utilities from your provided file --- */
+
+.shadow-soft {
+    box-shadow: 6px 6px 12px #b8b9be, -6px -6px 12px #ffffff !important;
+    border: 1px solid rgba(255,255,255, 0.2); 
+}
+
+.shadow-inset {
+    box-shadow: inset 2px 2px 5px #b8b9be, inset -3px -3px 7px #FFFFFF !important;
+}
+
+/* Card Overrides */
+.card {
+    background-color: var(--primary);
+    border: 0.0625rem solid rgba(243, 247, 250, 0.05);
+    border-radius: 0.55rem;
+    box-shadow: 6px 6px 12px #b8b9be, -6px -6px 12px #ffffff; /* Default soft shadow for cards */
+}
+
+.card-header {
+    background-color: #f3f7fa;
+    border-bottom: 0.0625rem solid rgba(243, 247, 250, 0.05);
+}
+
+/* Form Controls */
+.form-control {
+    background-color: var(--primary);
+    color: var(--gray);
+    border: 0.0625rem solid #D1D9E6;
+    border-radius: 0.55rem;
+    box-shadow: inset 2px 2px 5px #b8b9be, inset -3px -3px 7px #FFFFFF;
+}
+
+.form-control:focus {
+    background-color: var(--primary);
+    color: var(--gray);
+    border-color: #D1D9E6;
+    box-shadow: inset 2px 2px 5px #b8b9be, inset -3px -3px 7px #FFFFFF; 
+}
+
+/* Buttons */
+.btn {
+    border-radius: 0.55rem;
+    box-shadow: 3px 3px 6px #b8b9be, -3px -3px 6px #ffffff;
+    border: 0.0625rem solid transparent;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    box-shadow: inset 2px 2px 5px #b8b9be, inset -3px -3px 7px #FFFFFF;
+    transform: translateY(1px);
+}
+
+.btn-primary {
+    color: #31344b;
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    color: #31344b;
+    background-color: #cfd1df;
+    border-color: #c8cad9;
+}
+
+/* Navbar */
+.navbar-neumorphic {
+    background-color: var(--primary) !important;
+    box-shadow: 6px 6px 12px #b8b9be, -6px -6px 12px #ffffff;
+    margin-bottom: 2rem;
+    padding: 1rem;
+}
+
+.navbar-brand {
+    color: var(--black) !important;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.nav-link {
+    color: var(--gray) !important;
+    font-weight: 600;
+}
+
+/* Alerts */
+.alert {
+    border: 0;
+    border-radius: 0.55rem;
+    box-shadow: inset 2px 2px 5px #b8b9be, inset -3px -3px 7px #FFFFFF; 
+}
+
+.alert-danger {
+    color: var(--danger);
+    background-color: #e6e7ee; /* Keep bg soft, text danger */
+}
+
+.alert-success {
+    color: var(--success);
+    background-color: #e6e7ee;
+}

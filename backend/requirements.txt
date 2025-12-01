@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+Flask-JWT-Extended
+Flask-RESTful
+Flask-Caching
+redis
+celery
+python-dotenv
+secure-smtplib
